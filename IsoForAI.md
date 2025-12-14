@@ -20,6 +20,8 @@ Speaker Notes:
 *   **The "Why"**: As ML engineers, we love focusing on architecture, hyperparameter tuning, and getting that SOTA (State of the Art) accuracy. But in the professional world, especially in 2025, building a model is only 20% of the job. The other 80% is governance, safety, and reliability.
 *   **The Shift**: We are moving from a "Wild West" era of AI development to a regulated industrial era. Just like civil engineers have building codes, we now have ISO standards.
 *   **Goal**: My goal today isn't to bore you with legal text, but to translate these bureaucratic standards into actual engineering practices you can use in your MLOps pipelines and model development lifecycles.
+Free-stye:
+  Bien, esta industria es muy dinaminca. Hoy estamos en un momento clave, donde la regulacion empieza a tomar mucha mas importancia.
 -->
 
 ---
@@ -40,6 +42,10 @@ Speaker Notes:
 *   **ISO 23894**: Then we'll get into Risk Management. This is crucial for those of you interested in AI Safety and Robustness.
 *   **ISO 25059**: We'll discuss Quality Models. This defines what "quality" actually means for a neural network beyond just accuracy metrics.
 *   **Implementation**: Finally, we will translate this into code, discussing tools like DVC, MLflow, and Model Cards that help you achieve compliance.
+
+// aiso uai i si 42 thousand and one
+// aiso uai i si two three eight nine four
+// aiso uai i si 25 zero five nine
 -->
 
 ---
@@ -53,7 +59,7 @@ Speaker Notes:
 
 <!-- 
 Speaker Notes:
-*   **Global Compliance**: The EU AI Act is now in full force. If you want to deploy a high-risk AI system in Europe, you generally need to conform to harmonized standards. ISO standards are often the blueprint for these laws. Ignoring them means your product is illegal in major markets.
+*   **Global Compliance**: The EU AI Act (European Union Artificital INtelligence Act) is now in full force. If you want to deploy a high-risk AI system in Europe, you generally need to conform to harmonized standards. ISO standards are often the blueprint for these laws. Ignoring them means your product is illegal in major markets.
 *   **Trust**: Clients don't trust "black boxes" anymore. They want certification. Being able to say "Our development process follows ISO 42001" is a massive competitive advantage.
 *   **Career Growth**: Look at job descriptions for Senior and Staff ML Engineers. They are asking for "experience with AI governance" and "responsible AI." Knowing these standards makes you hireable for leadership roles.
 *   **Liability**: If your self-driving car crashes or your medical bot misdiagnoses, the first question a court will ask is: "Did you follow standard engineering practices?" If you followed ISO standards, you have a defense. If you just "winged it," you are in trouble.
